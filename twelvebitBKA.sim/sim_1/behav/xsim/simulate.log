@@ -1,0 +1,10 @@
+Time resolution is 1 ps
+Time=0 | a=111111111111 | b=000000000000 | cin=1 | sum=000000000000 | cout=1
+Time=10 | a=100000000001 | b=100000000001 | cin=1 | sum=000000000011 | cout=1
+Time=20 | a=111111111110 | b=000000000001 | cin=1 | sum=000000000000 | cout=1
+Time=30 | a=000000111111 | b=000000000001 | cin=1 | sum=000001000001 | cout=0
+Time=40 | a=100000000011 | b=110000000011 | cin=0 | sum=010000000110 | cout=1
+Time=50 | a=101010101010 | b=010101010101 | cin=0 | sum=111111111111 | cout=0
+Time=60 | a=111111111111 | b=111111111111 | cin=1 | sum=111111111111 | cout=1
+Time=70 | a=110011001100 | b=001100110011 | cin=1 | sum=000000000000 | cout=1
+$stop called at time : 80 ns : File "C:/Users/htara/OneDrive/Desktop/VIVA/twelvebitBKA/twelvebitBKA.srcs/sim_1/new/tb.v" Line 35
